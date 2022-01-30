@@ -26,7 +26,7 @@ anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 # Retrieve by name (offline) - BETA
 - Function: `.get_anime_from_database()`
 
-This function is **depreciated** at its current state. It allows the user to retrieve anime with a given name offline from the local databases. 
+The use of this function is _**not advisable**_ at its current state. This allows the user to retrieve anime with a given name offline from the local databases. 
 ```python
 from AnilistPython import Anilist
 anilist = Anilist()
@@ -68,10 +68,40 @@ ani_list_2 = anilist.search_anime(genre='action', year='2016', score=80, id_only
 AnilistPython can also retrieve anime data given the ID of the anime from Anilist.co
 ```python
 
-from __init__ import Anilist
+from AnilistPython import Anilist
 anilist = Anilist()
 
 anime_dict = anilist.get_anime_with_id(126830) #Code Geass
-
-
 ```
+
+# Print Anime Info
+- Function: `.print_anime_info()`
+This feature automatically formats the data retrieved from the anime and displays this information in the terminal. 
+```python
+
+from AnilistPython import Anilist
+anilist = Anilist()
+
+anilist.print_anime_info('no game no life')
+```
+Sample Output
+```
+=========================================== ANIME INFO ===========================================
+Name(romaji): No Game No Life
+Name(Eng): No Game, No Life
+Started Airing On: 4/9/2014
+Ended On: 6/25/2014
+Cover Image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx19815-bIo51RMWWhLv.jpg
+Banner Image: https://s4.anilist.co/file/anilistcdn/media/anime/banner/19815.jpg
+Airing Format: TV
+Airing Status: FINISHED
+Total Ep Count: 12
+Season: SPRING
+Description: <removed in the documentation>
+(Source: Anime News Network)
+Ave. Score: 78
+Genres: ['Adventure', 'Comedy', 'Ecchi', 'Fantasy']
+Next Ep Airing Date: None
+```
+
+# Get Anime ID
