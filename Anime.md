@@ -23,7 +23,7 @@ anime_dict = anilist.get_anime('Seraph of the End', manual_select=True)
 anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 ```
 
-# Retrieve by genre, year, and/or score 
+# Retrieve by genre, year, score 
 - Function: `.search_anime()`
 
 AnilistPython version 0.1.1 has initialized support for anime search given the genre, year, and/or score of the anime. 
