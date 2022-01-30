@@ -1,4 +1,4 @@
-## Retrieve Anime Data By -> Name
+## Retrieve by name
 AnilistPython offers the ability to retrieve the anime information when given the name of the anime. The name of the anime does not have to be exactly accurate (the search engine will automatically resolve this). 
 
 ```python
@@ -15,13 +15,13 @@ The function `.get_anime()` allows to user to select which of the top three sear
 anime_dict = anilist.get_anime('Seraph of the End', manual_select=True)
 ```
 
-#### Deepsearch feature
+#### Deepsearch Feature
 The function `.get_anime()` is currently supported by DeepSearch. DeepSearch is a built-in extension that helps AnilistPython to return more accurate search results. Although the DeepSearch module is favorable to use in most cases, it does, however, take around 15% more time to retrieve the information.
 ```python
 anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 ```
 
-## Retrieve Anime Data By -> Genre, Year, and/or Score 
+## Retrieve by genre, year, and/or score 
 AnilistPython version 0.1.1 has initialized support for anime search given the genre, year, and/or score of the anime. 
 
 ```python
