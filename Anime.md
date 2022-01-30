@@ -26,7 +26,7 @@ anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 # Retrieve by name (offline) - BETA
 - Function: `.get_anime_from_database()`
 
-This function allows the user to retrieve anime with a given name offline from the local databases. 
+This function is **depreciated** at its current state. It allows the user to retrieve anime with a given name offline from the local databases. 
 ```python
 from AnilistPython import Anilist
 anilist = Anilist()
