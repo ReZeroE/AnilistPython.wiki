@@ -1,4 +1,4 @@
-# Retrieve by name
+# Retrieve by name (online)
 - Function: `.get_anime()`
 
 AnilistPython offers the ability to retrieve the anime information when given the name of the anime. The name of the anime does not have to be exactly accurate (the search engine will automatically resolve this). 
@@ -22,6 +22,21 @@ anime_dict = anilist.get_anime('Seraph of the End', manual_select=True)
 ```python
 anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 ```
+
+# Retrieve by name (offline) - BETA
+- Function: `.get_anime_from_database()`
+
+This function allows the user to retrieve anime with a given name offline from the local databases. 
+```python
+from AnilistPython import Anilist
+anilist = Anilist()
+
+anime_list = anilist.get_anime_from_database('Seraph of the End')
+```
+The `anime_list` will contain all the close search results for the anime named "seraph of the end".
+
+Note: this feature is currently in BETA testing and does not guarantee accurate and efficient searches. The first search of an anime will generally take some time, but the results will be automatically cached. The second search for the same anime will be much faster thanks to the cache design of the database system. 
+
 
 # Retrieve by genre, year, score 
 - Function: `.search_anime()`
