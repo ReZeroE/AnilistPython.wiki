@@ -8,14 +8,18 @@ anilist = Anilist()
 anime_dict = anilist.get_anime('Seraph of the End')
 ```
 
-#### Manually Select Result
+
+**Manually Select Result**
+
 The function `.get_anime()` allows to user to select which of the top three search results should be retrieved. (`manual_select` is set to `False` by default)
 
 ```python
 anime_dict = anilist.get_anime('Seraph of the End', manual_select=True)
 ```
 
-#### Deepsearch Feature
+
+**Deepsearch Feature**
+
 The function `.get_anime()` is currently supported by DeepSearch. DeepSearch is a built-in extension that helps AnilistPython to return more accurate search results. Although the DeepSearch module is favorable to use in most cases, it does, however, take around 15% more time to retrieve the information.
 ```python
 anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
