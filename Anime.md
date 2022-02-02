@@ -1,3 +1,12 @@
+# Anime Retrieval
+The following functions are supported by AnilistPython version 0.1.1.
+- `.get_anime()` - search anime by name (online)
+- `.get_anime_from_database()` - search anime by name (offline - BETA)
+- `.search_anime()` - search anime by genre, year, and/or score
+- `.get_anime_with_id()` - search anime by ID
+- `.get_anime_id()` - get anime ID
+- `.print_anime_info()` - print anime information
+
 # Retrieve by name (online)
 - Function: `.get_anime()`
 
@@ -76,6 +85,8 @@ anime_dict = anilist.get_anime_with_id(126830) #Code Geass
 
 
 # Get Anime ID
+- Function: `.get_anime_id()`
+
 The AnilistPython library also allows the user to retrieve anime ID from Anilist.co.
 ```python
 
@@ -88,6 +99,7 @@ This will return the anime ID of No Game No Life formatted as an int from Anilis
 
 # Print Anime Info
 - Function: `.print_anime_info()`
+
 This feature automatically formats the data retrieved from the anime and displays this information in the terminal. 
 ```python
 
