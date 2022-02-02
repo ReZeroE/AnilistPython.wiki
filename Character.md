@@ -1,4 +1,4 @@
-# Character Retrieval
+# Character Overview
 The following functions are supported by AnilistPython version 0.1.1.
 - `.get_character()` - search character by name
 - `.get_character_with_id()` - search character by ID
