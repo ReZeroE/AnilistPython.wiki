@@ -74,6 +74,18 @@ anilist = Anilist()
 anime_dict = anilist.get_anime_with_id(126830) #Code Geass
 ```
 
+
+# Get Anime ID
+The AnilistPython library also allows the user to retrieve anime ID from Anilist.co.
+```python
+
+from AnilistPython import Anilist
+anilist = Anilist()
+
+anilist.get_anime_id('no game no life')
+```
+This will return the anime ID of No Game No Life formatted as an int from Anilist.
+
 # Print Anime Info
 - Function: `.print_anime_info()`
 This feature automatically formats the data retrieved from the anime and displays this information in the terminal. 
@@ -103,14 +115,3 @@ Ave. Score: 78
 Genres: ['Adventure', 'Comedy', 'Ecchi', 'Fantasy']
 Next Ep Airing Date: None
 ```
-
-# Get Anime ID
-The AnilistPython library also allows the user to retrieve anime ID from Anilist.co.
-```python
-
-from AnilistPython import Anilist
-anilist = Anilist()
-
-anilist.get_anime_id('no game no life')
-```
-This will return the anime ID of No Game No Life formatted as an int from Anilist.
