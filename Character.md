@@ -74,7 +74,7 @@ Kirito is the main protagonist of the series. He is a "solo" player, a player wh
 Image: https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9.png
 ```
 
-# Anime Dict Keys
+# Character Dict Keys
 The following are keys from the anime dictionary retrieved.
 ```ruby
 #CHARACTER DICTIONARY KEYS
