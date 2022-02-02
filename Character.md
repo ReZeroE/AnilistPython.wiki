@@ -1,3 +1,11 @@
+# Character Retrieval
+The following functions are supported by AnilistPython version 0.1.1.
+- `.get_character()` - search anime by name
+- `.get_character_with_id()` - search character by ID
+- `.get_character_id()` - get character ID
+- `.print_anime_info()` - print anime information
+
+
 # Retrieve by name
 - Function: `.get_character()`
 
@@ -32,7 +40,7 @@ anime_dict = anilist.get_character_with_id(13701)
 
 
 # Get Character ID
-- Function: `.get_anime_id()`
+- Function: `.get_character_id()`
 The AnilistPython library also allows the user to retrieve character ID from Anilist.co.
 ```python
 
@@ -40,7 +48,7 @@ from AnilistPython import Anilist
 anilist = Anilist()
 
 # returns character Milim's ID on Anilist
-anilist.get_anime_id('Milim')
+anilist.get_character_id('Milim')
 ```
 
 # Print Character Info
