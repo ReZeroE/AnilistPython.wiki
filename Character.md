@@ -19,7 +19,7 @@ anilist = Anilist()
 anime_dict = anilist.get_character("Emilia") 
 ```
 
-**Manually Select Result:** The function `.get_anime()` allows to user to select which of the top three search results should be retrieved. (`manual_select` is set to `False` by default)
+**Manually Select Result:** The function `.get_character()` allows to user to select which of the top three search results should be retrieved. (`manual_select` is set to `False` by default)
 
 ```python
 anime_dict = anilist.get_character("Emilia", manual_select=True)
