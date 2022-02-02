@@ -1,9 +1,9 @@
 # Character Retrieval
 The following functions are supported by AnilistPython version 0.1.1.
-- `.get_character()` - search anime by name
+- `.get_character()` - search character by name
 - `.get_character_with_id()` - search character by ID
 - `.get_character_id()` - get character ID
-- `.print_anime_info()` - print anime information
+- `.print_anime_info()` - print character information
 
 
 # Retrieve by name
