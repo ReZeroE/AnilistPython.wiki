@@ -115,3 +115,23 @@ Ave. Score: 78
 Genres: ['Adventure', 'Comedy', 'Ecchi', 'Fantasy']
 Next Ep Airing Date: None
 ```
+
+# More Info
+The following are keys from the anime dictionary retrieved.
+```ruby
+#ANIME DICTIONARY KEYS
+- name_romaji 
+- name_english
+- starting_time
+- ending_time
+- cover_image
+- banner_image
+- airing_format
+- airing_status
+- airing_episodes
+- season
+- desc
+- average_score
+- genres
+- next_airing_ep 
+```
