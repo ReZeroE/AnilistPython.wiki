@@ -116,7 +116,7 @@ Genres: ['Adventure', 'Comedy', 'Ecchi', 'Fantasy']
 Next Ep Airing Date: None
 ```
 
-# More Info
+# Anime Dict Keys
 The following are keys from the anime dictionary retrieved.
 ```ruby
 #ANIME DICTIONARY KEYS
