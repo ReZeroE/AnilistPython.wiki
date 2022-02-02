@@ -105,3 +105,12 @@ Next Ep Airing Date: None
 ```
 
 # Get Anime ID
+The AnilistPython library also allows the user to retrieve anime ID from Anilist.co.
+```python
+
+from AnilistPython import Anilist
+anilist = Anilist()
+
+anilist.get_anime_id('no game no life')
+```
+This will return the anime ID of No Game No Life formatted as an int from Anilist.
