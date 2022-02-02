@@ -77,7 +77,7 @@ Image: https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9
 # Anime Dict Keys
 The following are keys from the anime dictionary retrieved.
 ```ruby
-#ANIME DICTIONARY KEYS
+#CHARACTER DICTIONARY KEYS
 - first_name 
 - last_name
 - native_name    
