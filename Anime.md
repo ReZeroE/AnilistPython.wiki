@@ -1,4 +1,4 @@
-# Anime Retrieval
+# Anime Overview
 The following functions are supported by AnilistPython version 0.1.1.
 - `.get_anime()` - search anime by name (online)
 - `.get_anime_from_database()` - search anime by name (offline - BETA)
