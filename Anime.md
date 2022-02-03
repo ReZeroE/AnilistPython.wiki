@@ -1,11 +1,13 @@
 # Anime Overview
 The following functions are supported by AnilistPython version 0.1.1.
-- `.get_anime()` - search anime by name (online)
-- `.get_anime_from_database()` - search anime by name (offline - BETA)
-- `.search_anime()` - search anime by genre, year, and/or score
-- `.get_anime_with_id()` - search anime by ID
-- `.get_anime_id()` - get anime ID
-- `.print_anime_info()` - print anime information
+* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-online) `.get_anime()` - search anime by name (online)
+* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-offline---beta) `.get_anime_from_database()` - search anime by name (offline - BETA)
+* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-genre-year-score) `.search_anime()` - search anime by genre, year, and/or score
+* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-id) `.get_anime_with_id()` - search anime by ID
+* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#get-anime-id) `.get_anime_id()` - get anime ID
+* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#print-anime-info) `.print_anime_info()` - print anime information
+
+***
 
 # Retrieve by name (online)
 - Function: `.get_anime()`
@@ -32,6 +34,8 @@ anime_dict = anilist.get_anime('Seraph of the End', manual_select=True)
 anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 ```
 
+***
+
 # Retrieve by name (offline) - BETA
 - Function: `.get_anime_from_database()`
 
@@ -46,6 +50,8 @@ The `anime_list` will contain all the close search results for the anime named "
 
 Note: this feature is currently in BETA testing and does not guarantee accurate and efficient searches. The first search of an anime will generally take some time, but the results will be automatically cached. The second search for the same anime will be much faster thanks to the cache design of the database system. 
 
+
+***
 
 # Retrieve by genre, year, score 
 - Function: `.search_anime()`
@@ -71,6 +77,8 @@ To only retrieve the IDs, set `id_only` to `True`.
 ani_list_2 = anilist.search_anime(genre='action', year='2016', score=80, id_only=True)
 ```
 
+***
+
 # Retrieve by ID
 - Function: `.get_anime_with_id()`
 
@@ -84,6 +92,8 @@ anime_dict = anilist.get_anime_with_id(126830) #Code Geass
 ```
 
 
+***
+
 # Get Anime ID
 - Function: `.get_anime_id()`
 
@@ -96,6 +106,8 @@ anilist = Anilist()
 anilist.get_anime_id('no game no life')
 ```
 This will return the anime ID of No Game No Life formatted as an int from Anilist.
+
+***
 
 # Print Anime Info
 - Function: `.print_anime_info()`
