@@ -83,7 +83,7 @@ The following functions are supported by AnilistPython version 0.1.1.
 
 ***
 
-# Retrieve by name (online)
+## Retrieve by name (online)
 - Function: `.get_anime()`
 
 AnilistPython offers the ability to retrieve the anime information when given the name of the anime. The name of the anime does not have to be exactly accurate (the search engine will automatically resolve this). 
@@ -110,7 +110,7 @@ anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
 
 ***
 
-# Retrieve by name (offline) - BETA
+## Retrieve by name (offline) - BETA
 - Function: `.get_anime_from_database()`
 
 The use of this function is _**not advisable**_ at its current state. This allows the user to retrieve anime with a given name offline from the local databases. 
@@ -127,7 +127,7 @@ Note: this feature is currently in BETA testing and does not guarantee accurate 
 
 ***
 
-# Retrieve by genre, year, score 
+## Retrieve by genre, year, score 
 - Function: `.search_anime()`
 
 AnilistPython version 0.1.1 has initialized support for anime search given the genre, year, and/or score of the anime. 
@@ -153,7 +153,7 @@ ani_list_2 = anilist.search_anime(genre='action', year='2016', score=80, id_only
 
 ***
 
-# Retrieve by ID
+## Retrieve by ID
 - Function: `.get_anime_with_id()`
 
 AnilistPython can also retrieve anime data given the ID of the anime from Anilist.co
@@ -168,7 +168,7 @@ anime_dict = anilist.get_anime_with_id(126830) #Code Geass
 
 ***
 
-# Get Anime ID
+## Get Anime ID
 - Function: `.get_anime_id()`
 
 The AnilistPython library also allows the user to retrieve anime ID from Anilist.co.
@@ -183,7 +183,7 @@ This will return the anime ID of No Game No Life formatted as an int from Anilis
 
 ***
 
-# Print Anime Info
+## Print Anime Info
 - Function: `.print_anime_info()`
 
 This feature automatically formats the data retrieved from the anime and displays this information in the terminal. 
@@ -221,8 +221,9 @@ The following functions are supported by AnilistPython version 0.1.1.
 - `.get_character_id()` - get character ID
 - `.print_anime_info()` - print character information
 
+***
 
-# Retrieve by name
+## Retrieve by name
 - Function: `.get_character()`
 
 AnilistPython offers the ability to retrieve the character information when given the name of the character. The name of the character does not have to be exactly accurate (the search engine will automatically resolve this). 
@@ -231,7 +232,7 @@ AnilistPython offers the ability to retrieve the character information when give
 from AnilistPython import Anilist
 anilist = Anilist()
 
-# returns a dictionary containing the info about Emilia-tan 
+## returns a dictionary containing the info about Emilia-tan 
 anime_dict = anilist.get_character("Emilia") 
 ```
 
@@ -241,7 +242,9 @@ anime_dict = anilist.get_character("Emilia")
 anime_dict = anilist.get_character("Emilia", manual_select=True)
 ```
 
-# Retrieve by ID
+***
+
+## Retrieve by ID
 - Function: `.get_character_with_id()`
 
 AnilistPython can also retrieve character data given the ID of the anime from Anilist.co
@@ -250,12 +253,15 @@ AnilistPython can also retrieve character data given the ID of the anime from An
 from AnilistPython import Anilist
 anilist = Anilist()
 
-# returns a dictionary containing the info about Misaka Mikoto (ID:13701) from Railgun
+***
+
+## returns a dictionary containing the info about Misaka Mikoto (ID:13701) from Railgun
 anime_dict = anilist.get_character_with_id(13701) 
 ```
 
+***
 
-# Get Character ID
+## Get Character ID
 - Function: `.get_character_id()`
 The AnilistPython library also allows the user to retrieve character ID from Anilist.co.
 ```python
@@ -263,11 +269,13 @@ The AnilistPython library also allows the user to retrieve character ID from Ani
 from AnilistPython import Anilist
 anilist = Anilist()
 
-# returns character Milim's ID on Anilist
+## returns character Milim's ID on Anilist
 anilist.get_character_id('Milim')
 ```
 
-# Print Character Info
+***
+
+## Print Character Info
 - Function: `.print_anime_info()`
 This feature automatically formats the data retrieved from the anime and displays this information in the terminal. 
 ```python
@@ -297,7 +305,9 @@ The following functions are supported by AnilistPython version 0.1.1.
 - `.get_manga_id()` - get manga ID
 - `.print_manga_info()` - print manga information
 
-# Retrieve by name
+***
+
+## Retrieve by name
 - Function: `.get_manga()`
 
 AnilistPython offers the ability to retrieve the manga information when given the name of the manga. The name of the manga does not have to be exactly accurate (the search engine will automatically resolve this). 
@@ -306,7 +316,7 @@ AnilistPython offers the ability to retrieve the manga information when given th
 from AnilistPython import Anilist
 anilist = Anilist()
 
-# returns a dictionary containing the info about Emilia-tan 
+## returns a dictionary containing the info about Emilia-tan 
 anime_dict = anilist.get_manga("Solo Leveling") 
 ```
 
@@ -316,7 +326,9 @@ anime_dict = anilist.get_manga("Solo Leveling")
 anime_dict = anilist.get_manga("Solo Leveling", manual_select=True)
 ```
 
-# Retrieve by ID
+***
+
+## Retrieve by ID
 - Function: `.get_manga_with_id()`
 
 AnilistPython can also retrieve manga data given the ID of the anime from Anilist.co
@@ -325,12 +337,13 @@ AnilistPython can also retrieve manga data given the ID of the anime from Anilis
 from AnilistPython import Anilist
 anilist = Anilist()
 
-# returns a dictionary containing the info about the manga Tearmoon Empire (ID:113399)
+## returns a dictionary containing the info about the manga Tearmoon Empire (ID:113399)
 anime_dict = anilist.get_manga_with_id(113399) 
 ```
 
+***
 
-# Get Manga ID
+## Get Manga ID
 - Function: `.get_manga_id()`
 The AnilistPython library also allows the user to retrieve manga ID from Anilist.co.
 ```python
@@ -338,11 +351,13 @@ The AnilistPython library also allows the user to retrieve manga ID from Anilist
 from AnilistPython import Anilist
 anilist = Anilist()
 
-# returns Manga Eighty-Six's ID on Anilist
+## returns Manga Eighty-Six's ID on Anilist
 anilist.get_manga_id('eighty six')
 ```
 
-# Print Manga Info
+***
+
+## Print Manga Info
 - Function: `.print_manga_info()`
 This feature automatically formats the data retrieved from the anime and displays this information in the terminal. 
 ```python
