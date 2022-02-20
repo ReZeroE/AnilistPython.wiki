@@ -7,7 +7,7 @@
 ![licence](https://img.shields.io/github/license/ReZeroE/AnilistPython)
 ![Test](https://pepy.tech/badge/anilistpython)
 
-## Version 0.1.2 Overview
+## Version 0.1.3 Overview
 This recent update for AnilistPython has resulted in a moderate change in the library's archetecture for increased efficiency and speed. Various features have also been added to the library. Listed below are some of the main additions and alterations made to the library.
 
 **New features**:
@@ -26,7 +26,7 @@ Optimization and updates:
 ## How to use?
 **Step One:** Library Installation
 ``` python
-pip install AnilistPython==0.1.2
+pip install AnilistPython==0.1.3
 ```
 **Step Two:** Instance Creation
 ```python
@@ -42,7 +42,7 @@ The AnilistPython library has been split into three distinct sections. Each sect
 
 
 ## General Function Overview
-The following functions are supported by AnilistPyhon version 0.1.2. Only the default parameter has been displayed below. For more information, visit the [full documentation](https://github.com/ReZeroE/AnilistPython/wiki). 
+The following functions are supported by AnilistPyhon version 0.1.3. Only the default parameter has been displayed below. For more information, visit the [full documentation](https://github.com/ReZeroE/AnilistPython/wiki). 
 ```python
 # ANIME
 anilist.get_anime("Owari no Seraph")        # returns a dictionary containing info about owari no seraph
@@ -73,7 +73,7 @@ anilist.get_anime("Owari no Seraph", manual_select=True)
 ```
 
 # Anime Overview
-The following functions are supported by AnilistPython version 0.1.2.
+The following functions are supported by AnilistPython version 0.1.3.
 * [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-online) `.get_anime()` - search anime by name (online)
 * [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-offline---beta) `.get_anime_from_database()` - search anime by name (offline - BETA)
 * [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-genre-year-score) `.search_anime()` - search anime by genre, year, and/or score
@@ -130,7 +130,7 @@ Note: this feature is currently in BETA testing and does not guarantee accurate 
 ## Retrieve by genre, year, score 
 - Function: `.search_anime()`
 
-AnilistPython version 0.1.2 has initialized support for anime search given the genre, year, and/or score of the anime. 
+AnilistPython version 0.1.3 has initialized support for anime search given the genre, year, and/or score of the anime. 
 
 ```python
 from AnilistPython import Anilist
@@ -215,7 +215,7 @@ Next Ep Airing Date: None
 ```
 
 # Character Overview
-The following functions are supported by AnilistPython version 0.1.2.
+The following functions are supported by AnilistPython version 0.1.3.
 - `.get_character()` - search character by name
 - `.get_character_with_id()` - search character by ID
 - `.get_character_id()` - get character ID
@@ -299,7 +299,7 @@ Image: https://s4.anilist.co/file/anilistcdn/character/large/b36765-BnLbXg0Tzzh9
 ```
 
 # Manga Overview
-The following functions are supported by AnilistPython version 0.1.2.
+The following functions are supported by AnilistPython version 0.1.3.
 - `.get_manga()` - search manga by name
 - `.get_manga_with_id()` - search manga by ID
 - `.get_manga_id()` - get manga ID
