@@ -91,22 +91,29 @@ anilist.print_anime_info('no game no life')
 ```
 Sample Output
 ```
-=========================================== ANIME INFO ===========================================
-Name(romaji): No Game No Life
-Name(Eng): No Game, No Life
-Started Airing On: 4/9/2014
-Ended On: 6/25/2014
-Cover Image: https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx19815-bIo51RMWWhLv.jpg
-Banner Image: https://s4.anilist.co/file/anilistcdn/media/anime/banner/19815.jpg
-Airing Format: TV
-Airing Status: FINISHED
-Total Ep Count: 12
-Season: SPRING
-Description: <removed in the documentation>
-(Source: Anime News Network)
-Ave. Score: 78
-Genres: ['Adventure', 'Comedy', 'Ecchi', 'Fantasy']
-Next Ep Airing Date: None
+╒═════════════════╤═════════════════════════════════════════════════════════════════════════════════════════╕
+│ name_romaji     │ Owari no Seraph                                                                         │
+│ name_english    │ Seraph of the End: Vampire Reign                                                        │
+│ starting_time   │ 4/4/2015                                                                                │
+│ ending_time     │ 6/20/2015                                                                               │
+│ cover_image     │ https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20829-PYKVvgUqJVUK.png │
+│ banner_image    │ https://s4.anilist.co/file/anilistcdn/media/anime/banner/20829-1BRrVJAxlEKT.jpg         │
+│ airing_format   │ TV                                                                                      │
+│ airing_status   │ FINISHED                                                                                │
+│ airing_episodes │ 12                                                                                      │
+│ season          │ SPRING                                                                                  │
+│ desc            │ <...> (run .get_anime() for full view)                                                  │
+│ average_score   │ 73                                                                                      │
+│ genres          │ Action, Drama, Fantasy, Mystery, Supernatural                                           │
+│ next_airing_ep  │ N/A                                                                                     │
+│ is_adult        │ False                                                                                   │
+│ popularity      │ 206828                                                                                  │
+│ origin          │ JP                                                                                      │
+│ duration        │ 24 minutes                                                                              │
+│ updated_at      │ 2023-01-02 21:12:23                                                                     │
+│ source          │ MANGA                                                                                   │
+│ url             │ https://anilist.co/anime/20829                                                          │
+╘═════════════════╧═════════════════════════════════════════════════════════════════════════════════════════╛
 ```
 
 # Anime Dict Keys
