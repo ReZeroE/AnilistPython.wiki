@@ -1,81 +1,50 @@
 # Anime Overview
-The following functions are supported by AnilistPython version 0.1.1.
-* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-online) `.get_anime()` - search anime by name (online)
-* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-offline---beta) `.get_anime_from_database()` - search anime by name (offline - BETA)
-* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-genre-year-score) `.search_anime()` - search anime by genre, year, and/or score
-* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-id) `.get_anime_with_id()` - search anime by ID
-* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#get-anime-id) `.get_anime_id()` - get anime ID
-* [☆](https://github.com/ReZeroE/AnilistPython/wiki/Anime#print-anime-info) `.print_anime_info()` - print anime information
+The following functions are supported by AnilistPython version 1.0.0 and higher.
+
+
+* [Go to](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-name-online) `.get_anime()` - search anime by name (online)
+* [Go to](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-genre-year-score) `.search_anime()` - search anime by genre, year, and/or score
+* [Go to](https://github.com/ReZeroE/AnilistPython/wiki/Anime#retrieve-by-id) `.get_anime_with_id()` - search anime by ID
+* [Go to](https://github.com/ReZeroE/AnilistPython/wiki/Anime#get-anime-id) `.get_anime_id()` - get anime ID
+* [Go to](https://github.com/ReZeroE/AnilistPython/wiki/Anime#print-anime-info) `.print_anime_info()` - print anime information
 
 ***
 
 # Retrieve by name (online)
 - Function: `.get_anime()`
+- Full Function: `def get_anime(self, anime_name, count=3, deepsearch=False, manual_select=False) -> list:`
 
-AnilistPython offers the ability to retrieve the anime information when given the name of the anime. The name of the anime does not have to be exactly accurate (the search engine will automatically resolve this). 
+AnilistPython offers the ability to retrieve anime information when given the name of the anime. The name of the anime does not have to be 100% accurate (AniList's search engine will automatically resolve this). 
 
-```python
-from AnilistPython import Anilist
-anilist = Anilist()
-
-anime_dict = anilist.get_anime('Seraph of the End')
-```
-
-
-☆ **Manually Select Result:** The function `.get_anime()` allows to user to select which of the top three search results should be retrieved. (`manual_select` is set to `False` by default)
-
-```python
-anime_dict = anilist.get_anime('Seraph of the End', manual_select=True)
-```
-
-
-☆ **Deepsearch Feature:** The function `.get_anime()` is currently supported by DeepSearch. DeepSearch is a built-in extension that helps AnilistPython to return more accurate search results. Although the DeepSearch module is favorable to use in most cases, it does, however, take around 15% more time to retrieve the information.
-```python
-anime_dict = anilist.get_anime('Seraph of the End', deepsearch=True)
-```
-
-***
-
-# Retrieve by name (offline) - BETA
-- Function: `.get_anime_from_database()`
-
-The use of this function is _**not advisable**_ at its current state. This allows the user to retrieve anime with a given name offline from the local databases. 
-```python
-from AnilistPython import Anilist
-anilist = Anilist()
-
-anime_list = anilist.get_anime_from_database('Seraph of the End')
-```
-The `anime_list` will contain all the close search results for the anime named "seraph of the end".
-
-Note: this feature is currently in BETA testing and does not guarantee accurate and efficient searches. The first search of an anime will generally take some time, but the results will be automatically cached. The second search for the same anime will be much faster thanks to the cache design of the database system. 
-
-
-***
-
-# Retrieve by genre, year, score 
-- Function: `.search_anime()`
-
-AnilistPython version 0.1.1 has initialized support for anime search given the genre, year, and/or score of the anime. 
+`.get_anime()` returns a list of dictionaries, with each dictionary containing an anime's information. The number of dictionaries returned from calling `.get_anime()` can be specified with the optional parameter `count` (details below). All dictionaries will have the same key values. 
 
 ```python
 from AnilistPython import Anilist
 anilist = Anilist()
 
-ani_list = anilist.search_anime(genre=['Action', 'Adventure', 'Drama'], year=['2016', '2019'], score=range(80, 95))
-
-ani_list_2 = anilist.search_anime(genre='action', year='2016', score=80)
+ani_list = anilist.get_anime('Seraph of the End')
 ```
-The `ani_list` will contain a list of dictionaries with anime data given the following restrictions:
-- **Genre** must contain:      Action, Adventure, and Drama
-- **Year** must be from:       2016 or 2019
-- **Score** must range from:   80 to 95
 
+**Parameter**: `count:int`
+ - The number of anime dictionaries to fetch. Default to 3.
 
-To only retrieve the IDs, set `id_only` to `True`.
 ```python
-ani_list_2 = anilist.search_anime(genre='action', year='2016', score=80, id_only=True)
+# Results a list of three dictionaries 
+anime_res = anilist.get_anime('Seraph of the End', count=3)
 ```
+
+**Parameter**: `deepsearch:bool`
+ - The function `.get_anime()` is currently supported by DeepSearch. DeepSearch is a built-in extension that helps AnilistPython to return more accurate search results. Although the DeepSearch module is favorable to use in most cases, it does, however, take around 15% more time to retrieve the information.
+```python
+anime_res = anilist.get_anime('Seraph of the End', deepsearch=True)
+```
+
+**Parameter**: `manual_select:bool`
+ - When set to True, it allows the user to manually select the results from `.get_anime()` to return through standard input. Default to False.
+```python
+anime_res = anilist.get_anime('Seraph of the End', manual_select=True)
+```
+
 
 ***
 
