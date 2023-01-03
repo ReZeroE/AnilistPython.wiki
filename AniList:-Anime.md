@@ -91,28 +91,28 @@ anilist.print_anime_info('no game no life')
 ```
 Sample Output
 ```
-╒═════════════════╤═════════════════════════════════════════════════════════════════════════════════════════╕
-│ name_romaji     │ Owari no Seraph                                                                         │
-│ name_english    │ Seraph of the End: Vampire Reign                                                        │
-│ starting_time   │ 4/4/2015                                                                                │
-│ ending_time     │ 6/20/2015                                                                               │
-│ cover_image     │ https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx20829-PYKVvgUqJVUK.png │
-│ banner_image    │ https://s4.anilist.co/file/anilistcdn/media/anime/banner/20829-1BRrVJAxlEKT.jpg         │
+═════════════════╤═════════════════════════════════════════════════════════════════════════════════════════╕
+│ name_romaji     │ No Game No Life                                                                         │
+│ name_english    │ No Game, No Life                                                                        │
+│ starting_time   │ 4/9/2014                                                                                │
+│ ending_time     │ 6/25/2014                                                                               │
+│ cover_image     │ https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/nx19815-bIo51RMWWhLv.jpg │
+│ banner_image    │ https://s4.anilist.co/file/anilistcdn/media/anime/banner/19815-BqbuD0wyBS3P.jpg         │
 │ airing_format   │ TV                                                                                      │
 │ airing_status   │ FINISHED                                                                                │
 │ airing_episodes │ 12                                                                                      │
 │ season          │ SPRING                                                                                  │
 │ desc            │ <...> (run .get_anime() for full view)                                                  │
-│ average_score   │ 73                                                                                      │
-│ genres          │ Action, Drama, Fantasy, Mystery, Supernatural                                           │
+│ average_score   │ 78                                                                                      │
+│ genres          │ Adventure, Comedy, Ecchi, Fantasy                                                       │
 │ next_airing_ep  │ N/A                                                                                     │
 │ is_adult        │ False                                                                                   │
-│ popularity      │ 206828                                                                                  │
+│ popularity      │ 363239                                                                                  │
 │ origin          │ JP                                                                                      │
 │ duration        │ 24 minutes                                                                              │
-│ updated_at      │ 2023-01-02 21:12:23                                                                     │
-│ source          │ MANGA                                                                                   │
-│ url             │ https://anilist.co/anime/20829                                                          │
+│ updated_at      │ 2023-01-02 20:12:55                                                                     │
+│ source          │ LIGHT_NOVEL                                                                             │
+│ url             │ https://anilist.co/anime/19815                                                          │
 ╘═════════════════╧═════════════════════════════════════════════════════════════════════════════════════════╛
 ```
 
